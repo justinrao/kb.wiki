@@ -6,6 +6,11 @@ start-hbase.sh
 stop-dfs.sh
 stop-hbase.sh
 
+
+##### HBase Query
+
+scan 'qa:table', {COLUMNS => 'rx', ROWPREFIXFILTER => 'ABCD:20170405'}
+
 ##### Health Check
 hdfs fsck /
 
