@@ -3,3 +3,5 @@ http://weblogs.thinktecture.com/thomas/2017/02/cordova-vs-zonejs-or-why-is-angul
 ### Angular-CLI
 ng serve to public IP
 https://github.com/angular/angular-cli/issues/2542
+
+ng serve --host=0.0.0.0 --disable-host-check
