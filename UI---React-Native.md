@@ -16,3 +16,9 @@ Cross Platfomr (Andorid and iOS)
 | [React Native Starter Kit](https://github.com/mcnamee/react-native-starter-kit) | 1.3k| 
 | [30 days of React Native](https://github.com/fangwei716/30-days-of-react-native) |4k|
 
+
+### Server Side Rendering
+| Library | Github Stars|
+|-|-|
+| [Razzle](https://github.com/jaredpalmer/razzle) |3.1k|
+| [react-server](https://github.com/redfin/react-server) | 3.5k|
