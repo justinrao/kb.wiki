@@ -1,5 +1,5 @@
 ### Component Libraries
-Cross Platfomr (Andorid and iOS)
+Cross Platform (Andorid and iOS)
 
 | Library                                                                                  | Github Stars | Note                     |
 | ---------------------------------------------------------------------------------------- | ------------ | ------------------------ |
