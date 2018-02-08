@@ -1,12 +1,12 @@
 ### Component Libraries
 Cross Platfomr (Andorid and iOS)
 
-| Library                                                                                  | Github Stars |
-| ---------------------------------------------------------------------------------------- | ------------ |
-| [NavtiveBase](http://nativebase.io/)                                                     | 7.5k         |
-| [React Native Elements](https://github.com/react-native-community/react-native-elements) | 9.1k         |
-| [shoutem](https://github.com/shoutem/ui)                                                    | 3k          |
-| [kittenTricks](https://github.com/akveo/kittenTricks/)                                   | 3.3K         |
+| Library                                                                                  | Github Stars | Note                     |
+| ---------------------------------------------------------------------------------------- | ------------ | ------------------------ |
+| [NavtiveBase](http://nativebase.io/)                                                     | 7.5k         | Closer to Native Styling |
+| [React Native Elements](https://github.com/react-native-community/react-native-elements) | 9.1k         |                          |
+| [shoutem](https://github.com/shoutem/ui)                                                 | 3k           |                          |
+| [kittenTricks](https://github.com/akveo/kittenTricks/)                                   | 3.3K         |                          |
 
 ### CLI & Boilerplates
 
