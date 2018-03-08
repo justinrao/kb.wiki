@@ -1,31 +1,26 @@
 ### Component Libraries
-Cross Platform (Andorid and iOS)
 
-| Library                                                                                  | Github Stars | Note                     |
-| ---------------------------------------------------------------------------------------- | ------------ | ------------------------ |
-| [NavtiveBase](http://nativebase.io/)                                                     | 7.5k         | Closer to Native Styling |
-| [React Native Elements](https://github.com/react-native-community/react-native-elements) | 9.1k         |                          |
-| [shoutem](https://github.com/shoutem/ui)                                                 | 3k           |                          |
-| [kittenTricks](https://github.com/akveo/kittenTricks/)                                   | 3.3K         |                          |
 
-### CLI & Boilerplates
+| Library                                    | Github Stars | Note |
+| ------------------------------------------ | ------------ | ---- |
+| [material-ui](http://www.material-ui.com/) | 31k             |      |
+| [Ant-Design](https://ant.design/)|21k||
+| [Sementic-UI](https://github.com/Semantic-Org/Semantic-UI-React)|6k||
+| [Blueprint](http://blueprintjs.com/)|8.4k||
 
-| CLI Boilerplates | Github Stars|
-| -|-|
-| [Ignite](https://github.com/infinitered/ignite) | 7.1k| 
-| [React Native Starter Kit](https://github.com/mcnamee/react-native-starter-kit) | 1.3k| 
-| [30 days of React Native](https://github.com/fangwei716/30-days-of-react-native) |4k|
+- Reference: https://hackernoon.com/top-10-react-libraries-on-github-ebf730e7ac25
 
-### Libraries
 
-| Library | Usage | Github Stars |
-| React Navigation | Routing for React Native (https://reactnavigation.org/) | |
+### Design
 
-### Server Side Rendering
-| Library | Github Stars|
-|-|-|
-| [Razzle](https://github.com/jaredpalmer/razzle) |3.1k|
-| [react-server](https://github.com/redfin/react-server) | 3.5k|
+#### Dumb / Smart Components
+- [Slide Share: Dumb & Smart Components](https://www.slideshare.net/ShaiReznik/smart-and-dumb-components-58492451?qid=915a47eb-d2d4-4089-a5a8-9449d1c2b16a&v=&b=&from_search=1)
+
+#### Component Composition / High Order Component
+- [Facebook: High Order Component](https://reactjs.org/docs/higher-order-components.html)
+
+- [Slide Share : Ilya Gelman: High Order Component](https://www.slideshare.net/500Tech/higherorder-components-ilya-gelman)
+
 
 ### References
-- https://alligator.io/react/react-native-ui-toolkit-roundup/
+- https://github.com/markerikson/react-redux-links
