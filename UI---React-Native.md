@@ -16,9 +16,16 @@ Cross Platform (Andorid and iOS)
 | [React Native Starter Kit](https://github.com/mcnamee/react-native-starter-kit) | 1.3k| 
 | [30 days of React Native](https://github.com/fangwei716/30-days-of-react-native) |4k|
 
+### Libraries
+
+| Library | Usage | Github Stars |
+| React Navigation | Routing for React Native (https://reactnavigation.org/) | |
 
 ### Server Side Rendering
 | Library | Github Stars|
 |-|-|
 | [Razzle](https://github.com/jaredpalmer/razzle) |3.1k|
 | [react-server](https://github.com/redfin/react-server) | 3.5k|
+
+### References
+- https://alligator.io/react/react-native-ui-toolkit-roundup/
