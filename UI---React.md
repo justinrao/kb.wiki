@@ -7,7 +7,7 @@
 | [Ant-Design](https://ant.design/)|21k||
 | [Sementic-UI](https://github.com/Semantic-Org/Semantic-UI-React)|6k||
 | [Blueprint](http://blueprintjs.com/)|8.4k||
-| [gestalt][https://github.com/pinterest/gestalt]|1.4k|Pintrest|
+| [gestalt](https://github.com/pinterest/gestalt)|1.4k|Pintrest|
 
 - Reference: https://hackernoon.com/top-10-react-libraries-on-github-ebf730e7ac25
 
