@@ -7,7 +7,7 @@
 | [Ant-Design](https://ant.design/)|21k||
 | [Sementic-UI](https://github.com/Semantic-Org/Semantic-UI-React)|6k||
 | [Blueprint](http://blueprintjs.com/)|8.4k||
-| [gestalt](https://github.com/pinterest/gestalt)|1.4k|Pintrest|
+| [gestalt][https://github.com/pinterest/gestalt]|1.4k|Pintrest|
 
 - Reference: https://hackernoon.com/top-10-react-libraries-on-github-ebf730e7ac25
 
@@ -16,10 +16,9 @@
 
 #### Dumb / Smart Components
 
-- [Slide Share: Dumb & Smart Components](https://www.slideshare.net/ShaiReznik/smart-and-dumb-components-58492451?qid=915a47eb-d2d4-4089-a5a8-9449d1c2b16a&v=&b=&from_search=1)
-
+- [Youtube: Smart & Dumb Components](https://www.youtube.com/watch?v=WfRmhYgwIho&amp;t=25s)
+- [Slide Share: Container and Presentational Components](https://www.slideshare.net/ShaiReznik/smart-and-dumb-components-58492451?qid=915a47eb-d2d4-4089-a5a8-9449d1c2b16a&v=&b=&from_search=1)
 - [Dan Abramov: Dumb & Smart Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
-
 - [Example: Usage in Redux - TodoList App](https://redux.js.org/basics/example-todo-list)
 
 #### Component Composition / High Order Component
@@ -30,3 +29,15 @@
 
 ### References
 - https://github.com/markerikson/react-redux-links
+
+
+### Game
+https://hackernoon.com/how-i-built-a-super-simple-game-using-react-native-67bdade50373
+https://github.com/EricFreeman/react-trivia
+https://ccoenraets.github.io/react-trivia/
+http://nobrok.com/create-a-quiz-app-using-react-native/
+
+### Animation
+https://github.com/FormidableLabs/react-animations
+https://www.freshtilledsoil.com/whats-the-most-developer-friendly-react-animation-library/
+https://github.com/chenglou/react-motion
