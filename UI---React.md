@@ -13,6 +13,10 @@
 - Reference: https://hackernoon.com/top-10-react-libraries-on-github-ebf730e7ac25
 
 
+### Coding
+
+- [Medium:How to better orgainze your React project](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1)
+
 ### Design
 
 #### Dumb / Smart Components
