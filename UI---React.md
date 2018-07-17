@@ -37,6 +37,14 @@
 
 - [Slide Share : Ilya Gelman: High Order Component](https://www.slideshare.net/500Tech/higherorder-components-ilya-gelman)
 
+- [Youtube: React Component Patterns by Michael Chan](https://www.youtube.com/watch?v=YaZg8wg39QQ&t=17s)
+
+- HOC usage
+    - [Slide Share: D3 Resizing HOC](https://www.slideshare.net/JohnBartos/d3slides?qid=26b562b6-e6d9-40d9-8b81-d5e3a413106a&v=&b=&from_search=7)
+
+### Redux
+- [Hackernoon: Redux Step by Step: A Simple and Robust Workflow for Real Life Apps] (https://hackernoon.com/redux-step-by-step-a-simple-and-robust-workflow-for-real-life-apps-1fdf7df46092)
+
 
 ### References
 - https://github.com/markerikson/react-redux-links
