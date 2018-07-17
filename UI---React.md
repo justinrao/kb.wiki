@@ -10,8 +10,10 @@
 | [material-ui](http://www.material-ui.com/) | 31k             |      |
 | [Ant-Design](https://ant.design/)|21k||
 | [react-bootstrap](https://react-bootstrap.github.io/)|12k||
-| [Sementic-UI](https://github.com/Semantic-Org/Semantic-UI-React)|6k|Amazon, Netflix|
+| [Sementic-UI](https://github.com/Semantic-Org/Semantic-UI-React)|6k|Amazon, Netflix , [Themes](http://semantic-ui-forest.com/themes/)|
+| [UI-Kit](https://github.com/uikit/uikit) |13k||
 | [Blueprint](http://blueprintjs.com/)|8.4k|||
+| [grommet](https://github.com/grommet/grommet)|3.3k||
 | [gestalt](https://github.com/pinterest/gestalt)|1.4k|Pintrest|
 
 - Reference: https://hackernoon.com/top-10-react-libraries-on-github-ebf730e7ac25

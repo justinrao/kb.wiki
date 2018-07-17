@@ -1,0 +1,1 @@
+https://github.com/aws/aws-amplify/blob/master/docs/media/quick_start.md
