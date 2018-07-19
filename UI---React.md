@@ -34,6 +34,8 @@
 
 - [Sample Code: Smart & Dumb in React](https://github.com/raysmithdev/react-smart-dumb-component-example)
 
+- [Github: Comprehensive Introduction to @ngrx/store](https://gist.github.com/btroncone/a6e4347326749f938510)
+
 #### Component Composition / High Order Component
 - [Facebook: High Order Component](https://reactjs.org/docs/higher-order-components.html)
 
