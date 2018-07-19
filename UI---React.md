@@ -32,6 +32,8 @@
 - [Dan Abramov: Dumb & Smart Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
 - [Example: Usage in Redux - TodoList App](https://redux.js.org/basics/example-todo-list)
 
+- [Sample Code: Smart & Dumb in React](https://github.com/raysmithdev/react-smart-dumb-component-example)
+
 #### Component Composition / High Order Component
 - [Facebook: High Order Component](https://reactjs.org/docs/higher-order-components.html)
 
