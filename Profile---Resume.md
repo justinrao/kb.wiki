@@ -1,4 +1,4 @@
-- How long should a resume be?
+#### How long should a resume be?
 
   - For college grads is 1 – 2 pages and for more experienced professionals 2 – 4 pages
   - Mini Skirt Theory - long enough to cover the subject and short enough to create interest
