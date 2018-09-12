@@ -5,4 +5,4 @@
   - Reference:
     - [Monster: How to decide on resume length](https://www.monster.ca/career-advice/article/how-to-decide-on-resume-length-canada)
     - [LiveCareer: How Many Pages Should Your Resume Be](https://www.livecareer.com/career/advice/resume/resume-length)
-    -  [Quora: HOw long should a resume or CV be](https://www.quora.com/How-long-should-a-resume-or-curriculum-vitae-be)
+    -  [Quora: How long should a resume or CV be](https://www.quora.com/How-long-should-a-resume-or-curriculum-vitae-be)
