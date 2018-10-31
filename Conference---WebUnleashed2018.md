@@ -3,7 +3,32 @@
 Design the priority not the Layout
 Apply conditioanal css
 ￼
-￼
+####￼ Emphasize Conditions & Features, Not Devices
+
+- Input Method:
+    - Touch
+    - Keyboard / Mouse
+    - Hybrid
+    - Speech
+    - Joystick /Analog
+- Screen Size:
+    - Small
+    - Mid-Range
+    - Wide
+- Network Speed
+    - Slow (Edge/GPRS)
+    - Medium (3G)
+    - Fast
+- Network Condition
+    - Spotty, high letancy
+    - Reliable, Stable
+    - Primary Offline
+
+#### Create Your Own Style Guide
+1. Step #1: The visual inventory
+2. Step #2: Pattern Naming & Organizaing
+3. Step #3: Translate Inventory into HTML & CSS
+
 
 Device agnostics 
 CSS @support rule
