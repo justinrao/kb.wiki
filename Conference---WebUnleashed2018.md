@@ -1,3 +1,239 @@
+### Day1 - Session #1 - Responsive Design: Beyond Our Devices
+
+Design the priority not the Layout
+Apply conditioanal css
+￼
+￼
+
+Device agnostics 
+CSS @support rule
+
+
+### Day1 - Session #2 - Animation
+
+- Animation is efficient way to communicate
+    - Motion vs. Static
+    - Dorsal Stream (static) & Static Ventral (behaviour)
+    - Animation
+- Managing User’s cognition
+- Ethical Animation
+
+
+- Lighten Cognitive Load
+    - “Multithreaded” thinking
+        - Main brain
+        - visual side of brain
+    - Reduces “ change blindness”
+    - Cuing behaviour
+    - Connect state
+k
+- Spational Oriantation
+    - Build mental Map of out of the view
+    - Provide  sense of depth
+    - more important on mobile (smaller screen size)
+- Animation skews time
+    - time is a funny  thing
+    - Animation goers our perception of time
+
+- Emotion
+    - Influencing emotion
+        - Jump jump alone
+        - human draw meaning to motion
+    - Tool
+        - timing: duration (structure)
+        - spacing: easing (style) 
+    - Disney Guaide line
+        - follow- through
+            - serious follow through
+        - secondary action
+            - satisfaction - align more with reality
+        - Squash & Strech
+            - minicing mothion blur
+            - hard to get right
+        - Combine to form infiintie pat tele 
+- Finding the right character 
+    - conservationist vs. scorched earth
+    - physical object help
+    - use funny word to simulate the animation
+    - music might work too
+
+
+- Process
+    - Start early
+        - mood board
+        - wirefarme - storyboard
+    - Built
+        - iterative prototypes
+    - collaboaration is essentaionl
+        - pair with non-coder
+    - Don’t wit for permission
+        - Result speaks louder than conference talk
+- Always have the key character in mind
+- No brand is “too serious”
+
+
+### Day1 - Session #3 - Serverless
+Session #3 - Serverless
+
+- Why?
+    - limit knowledge you need, still work effectively
+    - concentrate on value delivery
+    - cheap (1000x at 80ms/exe -> $0.1667 @ 1K MB)
+    - auto-scaling 
+    - less complex development -> prototyping 
+    - get things done faster
+
+- When?
+    - websites/ APIs
+    - Event Streaming w/ Pub/Sub
+        - File upload
+        - server log
+        - schedule
+        - DB
+        - etc.
+    - IOT
+    - CI
+    - Image / Video Manipulation
+    - 
+- Why Not?
+    - lots of initial overhead to get started
+    - all providers are different (vendor lockin)
+    - No server = no control
+    - difficult to test
+    - logging & error handling
+    - cost modal may not make sense
+    - Execution time limits (5min AWS Lambda)
+    - Cold start (cost to load code)
+    - there’re decent solutions with above issues
+- What’s Next?
+    - Serverless DBs 
+    - Serverless Containers 
+
+Questions 
+ - serverless vs. DB as service (firebase)
+
+
+
+### Day1 - Session #4 - Data Visualization
+Session 4  Data Visualization	
+
+- chicken / egg
+    - narrative / data
+- Flavor of data
+    - structure - excel sheets
+    - semi
+    - unstructured. multi meda
+-
+- explore your data
+    - hypothesis
+    - trends
+    - outliers
+    - combine dataset
+    - deeper analysis
+    - consider view with difference Visulation
+
+
+- About missing data
+    - consider showing missing data
+- Are you twisting the narrative
+
+- understanding data types
+    - numeric data
+    - string data
+        - how to present 
+        - layering string data to visualization 
+        - bring it to life
+    - spatial data
+    - grouped data sets
+        - quantity
+        - pull out string data
+        - 
+- data vis -> data exploration
+    - individual to explore their narrative
+- creating a meaningful experience
+    - audience
+    - how much detail
+    - margin of error
+    - insight actionable for just informative
+    - story
+    - need visualization?
+- test difference ways of visualizing your data
+    - scale, dimension
+    - colors
+- clear, specific, kiss, to the point, line with uaudiance
+- reduce need for math
+
+Static -> Interactive -> static
+
+
+
+### Day1 - Session #6 - Prototyping
+Session 6 Prototyping
+
+Real value of prototyping is what to learn from it?
+    - Desirable
+    - profitable
+- A prototype worth 1000 meeting.
+- Type
+    - Lo-fi sketching & paper prototyping
+        -  Design Sprint 
+    - Design vignettes & micro-interactions with digital tools
+    - User journeys & stakeholder narrates with code
+- Choose the best fidelity fro your prototypes
+- Choose the best tools
+- “Perfect is the enemy of good enough”
+- Good / Fast /  cheap
+￼
+
+
+
+
+- Avoid falling in love with your first design
+- Expose your ideas to real users on real devices
+- Beware of over-engieering your prototypes
+- Fidelity additional is real
+    - Admitting you have a problem is the first step to recovery and regaining control of your design process
+- “The greatest teacher, failure is”
+- Prototyping mindset
+    - Discover and test for friction
+    - Neutralize the politics of deciding 
+    - invalidation is just as important as validation
+    - Build compromise with enthusiasm
+- software deign is ultimately about compromise 
+
+
+- The difference between science around and science is writing it down
+- Design for breakpoint and iteration
+    - inspiration, ideation, implementation
+- Keep a record of your progress
+- How Google sets goals
+    - Objec: ambitious
+    - result; measurable
+    - OKRs are public
+    - 0.7 is the magic number ( 0 - 1)
+- activity log / impact
+- practice the art of ruthless prioritization
+    - “doing more things does not drive fast or better results” 
+    - “ Doing better things drives better results” 
+    - “Even more accurately, doing one thing as best you can drives better results”
+    - 
+- Good communication is essential to building success at scale
+    - “The single biggest problem in communication is it’s taken place”
+    - Master the powers of active listening
+        - thing about reflect what they state to you
+    - Ask for feedback early and often. self initiative
+        - specific, context
+    - coolest can only be built
+- Foster consistency and improve productivity with design tooling.
+    - example: Sketch -> Sketch Plugin
+- Practice strength s building and invest in learning (active learning)
+- Google use the time between thanks giving -> new year for learning
+- Don’t take advice from successful people
+    - learn from the learning failure
+    - 
+
+
+
 ### Day2 - Session #1  Variations on a Theme
 
 Theming 
@@ -128,10 +364,10 @@ Code <——-> People
 Take Aways:
 
 1 Manager is not a promotion form Developer
-2. You are a person who can grow their skills
-3. DO think about your career
-4. Don’t limit yourself to DEv-> manager
-5. Jamie Stratham 
+1. You are a person who can grow their skills
+2. DO think about your career
+3. Don’t limit yourself to DEv-> manager
+4. Jamie Stratham 
 
 Jamiestrachan 
 
