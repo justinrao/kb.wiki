@@ -6,7 +6,7 @@
 
 3. Push yourself to learn what you don't know in a short time
 
-4. Build something in a very short time in a short time (24h, weekend)
+4. Build something in a very short time (24h, weekend)
 
 5. Meet potential employers at the sponsors’ booths 
 
