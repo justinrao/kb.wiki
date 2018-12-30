@@ -50,6 +50,13 @@
 - [Hackernoon: Redux Step by Step: A Simple and Robust Workflow for Real Life Apps] (https://hackernoon.com/redux-step-by-step-a-simple-and-robust-workflow-for-real-life-apps-1fdf7df46092)
 
 
+### Testing
+- [React Testing](UI---React---Testing.md)
+
+### Tooling
+- [Yarn vs NPM Cheat Sheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
+
+
 ### References
 - https://github.com/markerikson/react-redux-links
 
@@ -64,6 +71,3 @@ http://nobrok.com/create-a-quiz-app-using-react-native/
 https://github.com/FormidableLabs/react-animations
 https://www.freshtilledsoil.com/whats-the-most-developer-friendly-react-animation-library/
 https://github.com/chenglou/react-motion
-
-### Tooling
-- [Yarn vs NPM Cheat Sheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
