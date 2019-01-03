@@ -21,7 +21,7 @@
 
 ### Coding
 
-- [Medium:How to better orgainze your React project](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1)
+- [Medium: How to better organize your React project](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1)
 
 ### Design
 
@@ -39,7 +39,7 @@
 #### Component Composition / High Order Component
 - [Facebook: High Order Component](https://reactjs.org/docs/higher-order-components.html)
 
-- [Slide Share : Ilya Gelman: High Order Component](https://www.slideshare.net/500Tech/higherorder-components-ilya-gelman)
+- [Slide Share: Ilya Gelman: High Order Component](https://www.slideshare.net/500Tech/higherorder-components-ilya-gelman)
 
 - [Youtube: React Component Patterns by Michael Chan](https://www.youtube.com/watch?v=YaZg8wg39QQ&t=17s)
 
@@ -51,7 +51,7 @@
 
 
 ### Testing
-- [React Testing](./UI---React---Testing.md)
+- [React Testing](UI---React---Testing)
 
 ### Tooling
 - [Yarn vs NPM Cheat Sheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
