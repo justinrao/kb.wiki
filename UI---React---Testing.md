@@ -12,10 +12,10 @@
 - Event Testing
 - Value Testing
 
-!!! https://blog.bitsrc.io/how-to-test-react-components-using-jest-and-enzyme-fab851a43875
-https://daveceddia.com/what-to-test-in-react-app/
-https://www.leighhalliday.com/testing-react-jest-enzyme-sinon
-https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-redux-approach
+- [Tutorial: How to test react component using Jest and Enzyme](https://blog.bitsrc.io/how-to-test-react-components-using-jest-and-enzyme-fab851a43875)
+- [What to test in React App?](https://daveceddia.com/what-to-test-in-react-app/)
+- [Testing React Jest Enzme Sinon](https://www.leighhalliday.com/testing-react-jest-enzyme-sinon)
+- [Best Practices for unit testing with a React Redux apporach](https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-redux-approach)
 
 
 ### Testing Targets
