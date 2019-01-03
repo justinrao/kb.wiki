@@ -9,5 +9,5 @@
 #### Front-End
 - [React](UI---React)
 - [Angular](UI---Angular)
-- [React-Native](UI---React---Native)
+- [React-Native](UI---React-Native)
 - [Redux](UI--Redux)
