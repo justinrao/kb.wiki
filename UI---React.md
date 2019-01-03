@@ -51,7 +51,7 @@
 
 
 ### Testing
-- [React Testing](UI---React---Testing.md)
+- [React Testing](./UI---React---Testing.md)
 
 ### Tooling
 - [Yarn vs NPM Cheat Sheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
