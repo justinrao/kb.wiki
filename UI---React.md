@@ -56,6 +56,8 @@
 ### Tooling
 - [Yarn vs NPM Cheat Sheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
 
+### Typescript
+- https://github.com/sw-yx/react-typescript-cheatsheet
 
 ### References
 - https://github.com/markerikson/react-redux-links

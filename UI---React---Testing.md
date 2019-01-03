@@ -17,6 +17,7 @@ https://daveceddia.com/what-to-test-in-react-app/
 https://www.leighhalliday.com/testing-react-jest-enzyme-sinon
 https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-redux-approach
 
+
 ### Testing Targets
 #### Dumb Compoent
  - snapshot
@@ -31,6 +32,13 @@ https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-re
 #### Redux Side Effects
  -
 
+#### Testing Strategy
+ - Snapshot Testing
+   - When and when not to use snapshot testing - https://codeburst.io/a-place-for-jest-snapshot-testing-ca1fc737c457
+   - What is the intention when using snapshot test?
+ - Shallow Testing
+    - https://hackernoon.com/why-i-always-use-shallow-rendering-a3a50da60942
+    - https://blog.kentcdodds.com/why-i-never-use-shallow-rendering-c08851a68bb7
 
 ### Tooling
 #### Jest (Facebook)
