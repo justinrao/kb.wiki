@@ -34,24 +34,26 @@ https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-re
 
 #### Testing Strategy
  - Snapshot Testing
-   - When and when not to use snapshot testing - https://codeburst.io/a-place-for-jest-snapshot-testing-ca1fc737c457
+   - [Medium: A place for Jest snapshot testing](https://codeburst.io/a-place-for-jest-snapshot-testing-ca1fc737c457)
    - What is the intention when using snapshot test?
  - Shallow Testing
-    - https://hackernoon.com/why-i-always-use-shallow-rendering-a3a50da60942
-    - https://blog.kentcdodds.com/why-i-never-use-shallow-rendering-c08851a68bb7
+    - [Medium: Why I always use shallow rendering](https://hackernoon.com/why-i-always-use-shallow-rendering-a3a50da60942)
+    - [Medium: Why I never use shallow rendering](https://blog.kentcdodds.com/why-i-never-use-shallow-rendering-c08851a68bb7)
 
 ### Tooling
 #### Jest (Facebook)
 - like (karma)
-https://github.com/sapegin/jest-cheat-sheet
+- [Jest Doc](https://jestjs.io/docs/en/getting-started)
+- [Jest Cheatsheet](https://github.com/sapegin/jest-cheat-sheet)
 
 #### Enzyme (Airbnb)
 - like (jasmine - selector)
-- https://airbnb.io/enzyme/
+- [Enzyme Doc](https://airbnb.io/enzyme/)
 
 #### Sinon
 - like (jasmine - mock)
-- https://sinonjs.org/
+- [Sinon Doc](https://sinonjs.org/)
 
 #### ReactTestUtils (Facebook)
-- https://reactjs.org/docs/test-utils.html
+- alternative to Enzyme, less powerful
+- [ReactTestUtils Doc](https://reactjs.org/docs/test-utils.html)
