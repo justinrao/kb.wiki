@@ -5,6 +5,10 @@ https://github.com/aws/aws-amplify/blob/master/docs/media/quick_start.md
 
 https://read.acloud.guru/build-your-own-multi-user-photo-album-app-with-react-graphql-and-aws-amplify-18d9cfe27f60
 
+
+# API Gateway
+`aws apigateway get-rest-apis`
+
 # Serverless
 https://serverless-stack.com
 
