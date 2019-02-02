@@ -18,8 +18,13 @@
 
 - Reference: https://hackernoon.com/top-10-react-libraries-on-github-ebf730e7ac25
 
+### Component Life Cycle
 
-### Coding
+<iframe
+src="http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/">
+</iframe>
+
+### Coding Convention
 
 - [Medium: How to better organize your React project](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1)
 
