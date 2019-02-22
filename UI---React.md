@@ -27,6 +27,7 @@ src="http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/">
 ### Coding Convention
 
 - [Medium: How to better organize your React project](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1)
+- [Github: Redux/React Style Guide](https://gist.github.com/datchley/4e0d05c526d532d1b05bf9b48b174faf)
 
 ### Design
 
@@ -63,7 +64,8 @@ src="http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/">
 
 ### Typescript
 - https://github.com/sw-yx/react-typescript-cheatsheet
-
+- HOC with Typescript - https://medium.com/@jrwebdev/react-higher-order-component-patterns-in-typescript-42278f7590fb
+  
 ### Hook
 - [Tutorial:How to fetch data with React Hooks?
 ](https://www.robinwieruch.de/react-hooks-fetch-data/)
