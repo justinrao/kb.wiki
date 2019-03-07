@@ -7,16 +7,11 @@
   - No outsiders: (Unit) Tests should not test interaction with outside world!
 - Small, smaller, easier
 
-
-- Snapshot Testing
-- Event Testing
-- Value Testing
-
 - [Tutorial: How to test react component using Jest and Enzyme](https://blog.bitsrc.io/how-to-test-react-components-using-jest-and-enzyme-fab851a43875)
 - [What to test in React App?](https://daveceddia.com/what-to-test-in-react-app/)
 - [Testing React Jest Enzme Sinon](https://www.leighhalliday.com/testing-react-jest-enzyme-sinon)
 - [Best Practices for unit testing with a React Redux apporach](https://willowtreeapps.com/ideas/best-practices-for-unit-testing-with-a-react-redux-approach)
-
+- [Material UI: Testing Guide](https://material-ui.com/guides/testing/)
 
 ### Testing Targets
 #### Dumb Compoent

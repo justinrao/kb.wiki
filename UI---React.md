@@ -59,6 +59,10 @@ src="http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/">
 ### Testing
 - [React Testing](UI---React---Testing)
 
+### Folder Structure:
+- [Scale JS Codebase for Multiple Platform](https://github.com/neurosnap/blog/blob/master/scaling-js-codebase-multiple-platforms.md)
+- [index.js](https://alligator.io/react/index-js-public-interfaces/)
+
 ### Tooling
 - [Yarn vs NPM Cheat Sheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
 
