@@ -1,7 +1,4 @@
 
-#### Profile
-- [Resume](Profile---Resume)
-- [Hackathon](Hackathon)
 
 #### Frontend
 - [Design](UI---Design)
@@ -16,6 +13,10 @@
 
 #### Data
  - [Hbase & HDFS](Data---HBase-&-HDFS)
+
+#### Profile
+- [Resume](Profile---Resume)
+- [Hackathon](Hackathon)
 
 #### Other
 - [Conferences](Conference)
