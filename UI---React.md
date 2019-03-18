@@ -59,10 +59,13 @@ src="http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/">
 ### Testing
 - [React Testing](UI---React---Testing)
 
-### Folder Structure:
+### Folder Structure & Style Guide:
 - [Scale JS Codebase for Multiple Platform](https://github.com/neurosnap/blog/blob/master/scaling-js-codebase-multiple-platforms.md)
 - [index.js](https://alligator.io/react/index-js-public-interfaces/)
-
+- [How to structure your project in React Navtive](https://medium.freecodecamp.org/how-to-structure-your-project-and-manage-static-resources-in-react-native-6f4cfc947d92)
+- [React Redux Style Guide](https://gist.github.com/datchley/4e0d05c526d532d1b05bf9b48b174faf)
+  
+  
 ### Tooling
 - [Yarn vs NPM Cheat Sheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
 

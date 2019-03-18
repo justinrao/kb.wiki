@@ -44,6 +44,7 @@
 #### Enzyme (Airbnb)
 - like (jasmine - selector)
 - [Enzyme Doc](https://airbnb.io/enzyme/)
+- [Enzyme Cheatsheet](https://devhints.io/enzyme)
 
 #### Sinon
 - like (jasmine - mock)
