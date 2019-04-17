@@ -27,7 +27,6 @@ Cross Platform (Andorid and iOS)
 | [Razzle](https://github.com/jaredpalmer/razzle) |3.1k|
 | [react-server](https://github.com/redfin/react-server) | 3.5k|
 
-
-
-### References
+### References & Tutorials
+- [Awesome React Native](http://www.awesome-react-native.com/#tutorials)
 - https://alligator.io/react/react-native-ui-toolkit-roundup/
