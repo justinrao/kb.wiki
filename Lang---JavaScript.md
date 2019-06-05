@@ -1,6 +1,7 @@
 
 ### JS Engine
-- [Event Loop & More](https://www.youtube.com/watch?v=cCOL7MC4Pl0)
+- [Youtube: Jake Archibald: In The Loop - JSConf.Asia 2018](https://www.youtube.com/watch?v=cCOL7MC4Pl0)
+- [Youtube: What the heck is the event loop anyway? | Philip Roberts | JSConf EU](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
 
 
 ### ES6
