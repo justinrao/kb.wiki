@@ -1,5 +1,6 @@
-- How to provide interview feedback
-http://krishnabaidya2010testing.blogspot.ca/2010/11/samples-how-to-provide-interview.html
+# Interview Candidate
+
+- [How to provide interview feedback](http://krishnabaidya2010testing.blogspot.ca/2010/11/samples-how-to-provide-interview.html)
 
 - Phone Interview
   
@@ -7,8 +8,8 @@ http://krishnabaidya2010testing.blogspot.ca/2010/11/samples-how-to-provide-inter
   - Explain the interview process
   - Self-Introduction
   - Candidate self-introduction
-   - Explain a tech or a concept (frontend, backend, testing, CI/CD)
-  -  In-depth follow-up question through the navigation
+  - Explain a tech or a concept (frontend, backend, testing, CI/CD)
+  - In-depth follow-up question through the navigation
   - Explain concept (agile, coaching, spike, handle opposing view scenario)
   - What tech you'd like to explore outside of the job?
   - What would you change, if you're totally free to make a decision for your last project?
@@ -22,7 +23,7 @@ http://krishnabaidya2010testing.blogspot.ca/2010/11/samples-how-to-provide-inter
   - Learning: What's your process of learning new tech.
   
 - 2nd Round Interview
-  - Architecture Whiteboarding
+  - Architecture White-boarding
     - Use 'I' instead of we/they
     - Clearly show what exactly you work on. Using percentage & number.
     - Using color coding.
@@ -35,4 +36,3 @@ http://krishnabaidya2010testing.blogspot.ca/2010/11/samples-how-to-provide-inter
     - Relax the candidate and tell them they can ask back
     - Need a mouse, keyboard, water, etc?
   
-

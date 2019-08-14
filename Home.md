@@ -1,6 +1,7 @@
+# Justin Rao's Knowledge Base
 
+## Frontend
 
-#### Frontend
 - [Design](UI---Design)
 - [React](UI---React)
 - [Angular](UI---Angular)
@@ -8,16 +9,24 @@
 - [Redux](UI---Redux)
 - [React-Testing](UI---React---Testing)
 
-#### Cloud
+## Cloud
+
 - [AWS](Cloud---AWS)
 
-#### Data
- - [Hbase & HDFS](Data---HBase-&-HDFS)
+## Data
 
-#### Profile
+- [Hbase & HDFS](Data---HBase-&-HDFS)
+
+## Profile
+
 - [Resume](Profile---Resume)
 - [Hackathon](Hackathon)
 
-#### Other
+## Writing
+
+- [Medium](Writing---Medium)
+
+## Other
+
 - [Conferences](Conference)
 - [Tools & Commands](Tools-&-Commands)
