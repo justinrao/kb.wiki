@@ -15,6 +15,7 @@
 | [Blueprint](http://blueprintjs.com/)|8.4k|||
 | [grommet](https://github.com/grommet/grommet)|3.3k||
 | [gestalt](https://github.com/pinterest/gestalt)|1.4k|Pintrest|
+| [polaris](https://polaris.shopify.com/components/get-started)||polaris|
 
 - Reference: https://hackernoon.com/top-10-react-libraries-on-github-ebf730e7ac25
 
